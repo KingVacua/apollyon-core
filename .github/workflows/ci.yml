@@ -1,3 +1,5 @@
+# Purpose: Run CI checks.
+# State: live
 # apollyon-core holds no code yet. This job checks the files it does hold, so a
 # broken Dependabot config or an empty keepalive file fails here instead of
 # going quiet. When code lands, add its test command to this job.
