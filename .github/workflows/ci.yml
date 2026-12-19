@@ -1,9 +1,9 @@
 # Purpose: Run CI checks.
 # State: live
-# apollyon-core holds no service code yet. This job checks the files it does
-# hold, including the pre-push audit hook, so a broken Dependabot config, an
-# empty keepalive file or an invalid hook fails here instead of going quiet.
-# When code lands, add its test command to this job.
+# apollyon-core holds no Apollyon service code yet. This job checks the files
+# it does hold, including the pre-push audit hook and its tests, so a broken
+# hook, a broken Dependabot config or an empty keepalive file fails here
+# instead of going quiet.
 name: ci
 
 on:
@@ -64,3 +64,6 @@ jobs:
 
           print("keepalive.md, dependabot.yml and ci triggers look right")
           PY
+
+      - name: Run the test suite
+        run: python3 -m unittest discover -s tests -p 'test_*.py'
