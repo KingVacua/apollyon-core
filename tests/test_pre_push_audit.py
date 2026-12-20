@@ -845,7 +845,7 @@ class HookTestCase(unittest.TestCase):
         log = self.read_log(repo)
         self.assertEqual(len(log), 2)
         self.assertEqual(log[1]["result"], "blocked")
-        self.assertIn("working tree — uncommitted changes present", log[1]["fails"])
+        self.assertIn("working tree ??? uncommitted changes present", log[1]["fails"])
         self.assertEqual(log[1]["warnings"], 1)
 
     def test_log_disabled_by_config(self) -> None:
