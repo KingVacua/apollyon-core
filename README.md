@@ -4,7 +4,7 @@
 
 The working Apollyon code is in **[KingVacua/ApollyonCore](https://github.com/KingVacua/ApollyonCore)**:
 a governed task kernel with an append-only, hash-chained ledger, a CLI, a demo
-and 45 tests. Its `docs/scope.md` lists what is implemented, what is proposed
+and 45 tests. Its scope document lists what is implemented, what is proposed
 and what is deferred.
 
 This repository is not a service, a library or a deployment.
